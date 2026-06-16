@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Resonance Garden is an original WebGL arcade game built with Three.js."
+    />
+    <title>Resonance Garden</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game-canvas" aria-label="Resonance Garden game canvas"></canvas>
+
+      <main class="hud" aria-label="Game dashboard">
+        <section class="brand-panel" aria-labelledby="game-title">
+          <p class="eyebrow">WebGL / Three.js</p>
+          <h1 id="game-title">Resonance Garden</h1>
+          <p class="tagline">Wake the drifting blooms before static consumes the garden.</p>
+        </section>
+
+        <section class="stats-panel" aria-label="Current run statistics">
+          <div>
+            <span>Score</span>
+            <strong id="score">0</strong>
+          </div>
+          <div>
+            <span>Bloom</span>
+            <strong id="blooms">0/6</strong>
+          </div>
+          <div>
+            <span>Charge</span>
+            <strong id="charge">100%</strong>
+          </div>
+          <div>
+            <span>Best</span>
+            <strong id="best">0</strong>
+          </div>
+        </section>
+
+        <section class="action-panel" aria-label="Game actions">
+          <button id="start-button" type="button">Begin Run</button>
+          <button id="resonate-button" type="button" aria-pressed="false">Resonate</button>
+          <button id="pause-button" type="button" aria-pressed="false">Pause</button>
+        </section>
+      </main>
+
+      <aside class="toast-panel" aria-live="polite" aria-atomic="true">
+        <p id="status-text">Collect sparks, hold resonance, awaken every bloom.</p>
+      </aside>
+
+      <div class="mobile-stick" aria-hidden="true">
+        <div class="mobile-stick__nub"></div>
+      </div>
+
+      <section class="help-panel" aria-label="Controls">
+        <div><kbd>WASD</kbd><span>Move</span></div>
+        <div><kbd>Space</kbd><span>Resonate</span></div>
+        <div><kbd>P</kbd><span>Pause</span></div>
+        <div><kbd>R</kbd><span>Restart</span></div>
+      </section>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
